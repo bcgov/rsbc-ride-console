@@ -5,6 +5,7 @@ on:
   - push
   - pull_request
 
+permissions: write-all
 jobs:
   test-app:
     name: Unit Tests (App)
