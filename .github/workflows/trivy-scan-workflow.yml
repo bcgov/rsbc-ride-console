@@ -19,6 +19,8 @@ on:
         required: true
       DOCKER_PASSWORD:
         required: true
+        
+permissions: write-all
 jobs:
   trivy-scan:
     runs-on: ubuntu-latest
