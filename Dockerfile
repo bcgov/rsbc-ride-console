@@ -22,6 +22,7 @@ COPY /app /python/app
 COPY --from=frontend /app/dist /python/app/static_content
 WORKDIR /python
 
+
 # Expose port
 EXPOSE 3000
 
